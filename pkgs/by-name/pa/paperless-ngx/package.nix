@@ -22,7 +22,7 @@
   extraPythonPackageOverrides ? (_final: _prev: { }),
 }:
 let
-  defaultPythonPackageOverrides = final: prev: {
+  defaultPythonPackageOverrides = _final: prev: {
     django = prev.django_5;
 
     # tesseract5 may be overwritten in the paperless module and we need to propagate that to make the closure reduction effective
@@ -59,14 +59,14 @@ let
 in
 pythonPackages.buildPythonApplication (finalAttrs: {
   pname = "paperless-ngx";
-  version = "3.3.2";
+  version = "3.4.2";
   pyproject = true;
 
   src = fetchFromGitHub {
     owner = "paperless-ngx";
     repo = "paperless-ngx";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-523WG24e9qhBTdIl327HE/o8e0TwE+HEbHkWPxRZwgI=";
+    hash = "sha256-ODKumKcCaV2aljZhgdAQcWqw8qoG8uqaaP55gQ6Dfzw=";
   };
 
   postPatch = ''
@@ -87,6 +87,7 @@ pythonPackages.buildPythonApplication (finalAttrs: {
     "python-ipware"
     "redis"
     "regex"
+    "torch"
     "turbohtml"
     # requested by maintainer
     "imap-tools"
@@ -274,6 +275,8 @@ pythonPackages.buildPythonApplication (finalAttrs: {
     # flaky test:
     #   ValueError: Failed to open file for read: 'FileDoesNotExist("meta.json")'
     "src/documents/tests/test_permission_filtering_security.py::TestTrashRestorePermissionBoundary::test_restore_allows_document_with_explicit_delete_permission"
+    # OSError: [Errno 95] Operation not supported
+    "src/documents/tests/test_management_exporter.py::TestExportDerivedFileNameCollisions::test_long_titles_export_within_file_name_limit"
   ];
 
   doCheck = !stdenv.hostPlatform.isDarwin;

@@ -1,367 +1,367 @@
 {
   "aurorae": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/aurorae-6.8.1.tar.xz",
-    "hash": "sha256-P/1jge9fLrtAAZcLoK56Nllt2uc4P6PMGZ+UMOcu8oE="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/aurorae-6.8.3.tar.xz",
+    "hash": "sha256-y584w28yWHooIexTmXQkPYX5yCkJuORhi4//0zdh0pk="
   },
   "bluedevil": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/bluedevil-6.8.1.tar.xz",
-    "hash": "sha256-bB8kI5Px2y5H/xKoWyBws+iikrVNMHG23yDajzmr0Gg="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/bluedevil-6.8.3.tar.xz",
+    "hash": "sha256-UsO9vnX5hreW+r8ybEQUoH0P7LX7BmhExWc8C5H7s2s="
   },
   "breeze": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/breeze-6.8.1.tar.xz",
-    "hash": "sha256-tApjyyl/qm0PsuXxJ11m8Q+GivkyfvT+xpN++X9MGSQ="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/breeze-6.8.3.tar.xz",
+    "hash": "sha256-HUemH585fyEteiPX7XpyibAmdXoFBhAwS7lF3AZ5N+I="
   },
   "breeze-grub": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/breeze-grub-6.8.1.tar.xz",
-    "hash": "sha256-9Nd4poxQl2z9nhiL7Gq9BFSXeLvzAtKZkcjpZnhkhNo="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/breeze-grub-6.8.3.tar.xz",
+    "hash": "sha256-YZH4izBWxaTOJeWMacKSwb8WKgwiHT6EWzeP2feNDCM="
   },
   "breeze-gtk": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/breeze-gtk-6.8.1.tar.xz",
-    "hash": "sha256-VSzQ7MNX6kfRkO1pEJO/MpYnlf66mkyOmT+vDdHIBVc="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/breeze-gtk-6.8.3.tar.xz",
+    "hash": "sha256-m5bbLA3RpsoBj5uxzqTtCUfxQM0w8hBtllJEggLkfFA="
   },
   "breeze-plymouth": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/breeze-plymouth-6.8.1.tar.xz",
-    "hash": "sha256-PEHlimBJrlVH6DhiDMonnr4Kcnc+7npIJ+JlDY9R3+U="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/breeze-plymouth-6.8.3.tar.xz",
+    "hash": "sha256-7RTy8FjbILjLaS7jgkKK1Y8jjBj7ea3Xko9c6+iAttA="
   },
   "discover": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/discover-6.8.1.tar.xz",
-    "hash": "sha256-jiySAE3uaWoI2q+yY2LIRGj6LlqB/N86YsiKwqonqKc="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/discover-6.8.3.tar.xz",
+    "hash": "sha256-z7hR1kjWNGIu199oYRBnjs2RW8iT8N2lpZpPlMQliAc="
   },
   "drkonqi": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/drkonqi-6.8.1.tar.xz",
-    "hash": "sha256-1/Sp0RbV9kkDUqmcebXVcAMIQvS4fjmu6zDmljSQVOM="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/drkonqi-6.8.3.tar.xz",
+    "hash": "sha256-ogctz+quDZSPq5UYdmU+oANphMexOi/iBk3Mna14B8Y="
   },
   "flatpak-kcm": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/flatpak-kcm-6.8.1.tar.xz",
-    "hash": "sha256-CF9UW0dXG00L1vbxW3hACqzpLU6HEYZGgQt0zAQwLRM="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/flatpak-kcm-6.8.3.tar.xz",
+    "hash": "sha256-NDPYGci9RJYlzpABIxfkf2afI/kc398o1TKAJCCad7U="
   },
   "kactivitymanagerd": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/kactivitymanagerd-6.8.1.tar.xz",
-    "hash": "sha256-SccHQ7KTduppgYBI0syPiujLLeqq3b0AP783xydeCtI="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/kactivitymanagerd-6.8.3.tar.xz",
+    "hash": "sha256-rOhybWo/lXad08hhTUwKQyznVr1gqxJYSy0TKA20cfE="
   },
   "kde-cli-tools": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/kde-cli-tools-6.8.1.tar.xz",
-    "hash": "sha256-5IB5SFXEy/xik1Lc+E4VVhAEzHOsW5YkZyVpUgn36Cg="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/kde-cli-tools-6.8.3.tar.xz",
+    "hash": "sha256-LXAtAY6JXs+HnVgn11lEVjoSqyckTyMbq2xaQMdlbHY="
   },
   "kde-gtk-config": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/kde-gtk-config-6.8.1.tar.xz",
-    "hash": "sha256-ByxeheJs6lexNoPnJBM7aIb0lH/OKfZd7Ez1a71Z9Nc="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/kde-gtk-config-6.8.3.tar.xz",
+    "hash": "sha256-zl1VUEmvvyFiEl4daudaS5o+v6j4cEP5SgpERy2pbLQ="
   },
   "kdecoration": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/kdecoration-6.8.1.tar.xz",
-    "hash": "sha256-LsIIX0pGxtsZ/x860bq3uVRTeK86G+mmghaBAaHwTiU="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/kdecoration-6.8.3.tar.xz",
+    "hash": "sha256-d0Ncyd2kP/FOa5nPsISYrOdzD5lfxKtMIda+LRpsc6E="
   },
   "kdeplasma-addons": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/kdeplasma-addons-6.8.1.tar.xz",
-    "hash": "sha256-uFD5o9Bx5OSgKBT/cx2WgYWAEIraNvBcBTMYW9DPb/U="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/kdeplasma-addons-6.8.3.tar.xz",
+    "hash": "sha256-FsA9jpEWskGaLRg7goy4WKgLW1pEFbQbc4nK2tvQEvo="
   },
   "kglobalacceld": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/kglobalacceld-6.8.1.tar.xz",
-    "hash": "sha256-M8oGrvsX7mYygv5gptLXIR1YMlFdHwpDh6d4WL2t8hk="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/kglobalacceld-6.8.3.tar.xz",
+    "hash": "sha256-4PqLPZUehdFxPpL01cBiKlsM1EGlA4O4smrCXM6rRcY="
   },
   "kinfocenter": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/kinfocenter-6.8.1.tar.xz",
-    "hash": "sha256-wcX6jdmgPyr3dJNQdq8jAYSfMVrIQwkBbUec9qZU8Ds="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/kinfocenter-6.8.3.tar.xz",
+    "hash": "sha256-8U6AzpxjTtUxbbpyfjIW73NMfwgn3SFAWWIVAJujGgM="
   },
   "kmenuedit": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/kmenuedit-6.8.1.tar.xz",
-    "hash": "sha256-0XuxakbcZuapmOdKzTi028PRMXs9/cShyqFITzUg9Vw="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/kmenuedit-6.8.3.tar.xz",
+    "hash": "sha256-CKQBzsWw0MjZGP9yuejwr48PwccucfCVlH+UxrwvwzM="
   },
   "knighttime": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/knighttime-6.8.1.tar.xz",
-    "hash": "sha256-1sXU2sTHyb94Edrnm3tq2Za3vsm2iMS/zwHx/+XGBHo="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/knighttime-6.8.3.tar.xz",
+    "hash": "sha256-s2SlevGmKdXgnDajyFkHX46vokYyAZWVSPvDYph9fF8="
   },
   "kpipewire": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/kpipewire-6.8.1.tar.xz",
-    "hash": "sha256-5RUzlJH5VRp9i94RndVDRbZIRF2XQNJPNxq+X31Bl90="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/kpipewire-6.8.3.tar.xz",
+    "hash": "sha256-azF1ySgyLiCE+MQOUcBcJOOCOwUZX/befbJ8EwoZwS8="
   },
   "krdp": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/krdp-6.8.1.tar.xz",
-    "hash": "sha256-MsM1HKOWqhWAGWGk22KitFLzW6uKkfsMhizpnU0dSiM="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/krdp-6.8.3.tar.xz",
+    "hash": "sha256-ioDlpeDz57ZldSpgJkrDY2dDHW2IZc1XlzcAEKgZpAs="
   },
   "kscreen": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/kscreen-6.8.1.tar.xz",
-    "hash": "sha256-NAK3kWhTuxlM/q/yiGISbfBjDbVlEUPht8d/OGHTECw="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/kscreen-6.8.3.tar.xz",
+    "hash": "sha256-hm3q2La7P5dKZPGMkw4hmzWBGCE+UQ/Nqrr8N+56inM="
   },
   "kscreenlocker": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/kscreenlocker-6.8.1.tar.xz",
-    "hash": "sha256-ZmI3AJGlx4QntiB8q35Hdi08rnW3ZGrWjQbzBcEwCkU="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/kscreenlocker-6.8.3.tar.xz",
+    "hash": "sha256-A8YUgbuJNMa+r4+N2YbSZ5wPWfgzblSNhfCHK3Z+3wE="
   },
   "ksshaskpass": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/ksshaskpass-6.8.1.tar.xz",
-    "hash": "sha256-q7w60QzRzevv0gva2HIkt9wwXAm4hjtukMbIOL88MSI="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/ksshaskpass-6.8.3.tar.xz",
+    "hash": "sha256-k6zUPMGZ0mcU93Dl4M4IM67h257QCaPR6W/dDuo+MSg="
   },
   "ksystemstats": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/ksystemstats-6.8.1.tar.xz",
-    "hash": "sha256-1QnnlyPAUM/cxw1015e1AZuNYykEXIMv/HQJQH/wTgM="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/ksystemstats-6.8.3.tar.xz",
+    "hash": "sha256-cSbkF00GTkhlLpXS9TTa/7A7Q5x4sWOF7TUGFu+oEuA="
   },
   "kup": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/kup-6.8.1.tar.xz",
-    "hash": "sha256-hnSDNhcgs4n6nUIZ53/VFIYVfh/UEFh6hqtYsYBgenc="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/kup-6.8.3.tar.xz",
+    "hash": "sha256-Ds4rEEfodO+uyCamfO/LbFrHN+ifQ76PT7zlx30beUo="
   },
   "kwallet-pam": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/kwallet-pam-6.8.1.tar.xz",
-    "hash": "sha256-ifgjPJ0tl5PBRsrCtex944q14zdrkI+cDdcMvnCsIhc="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/kwallet-pam-6.8.3.tar.xz",
+    "hash": "sha256-xy1FG6vDawt4S6jiutAt1S5BbyGom3NyRE7Civx3Lqc="
   },
   "kwayland": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/kwayland-6.8.1.tar.xz",
-    "hash": "sha256-ymX95EpIHqPhRV6xTF9N1mUmepJWcxlJiKs5/PSumPk="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/kwayland-6.8.3.tar.xz",
+    "hash": "sha256-AAkCVLhvF3TilrTcfWnQc+4I77dUGcm10JVe6uA3ilY="
   },
   "kwayland-integration": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/kwayland-integration-6.8.1.tar.xz",
-    "hash": "sha256-8FDYDvzdvAOs9h3/BOcfGgaL3fqt9tgoli/Fo9zFzqo="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/kwayland-integration-6.8.3.tar.xz",
+    "hash": "sha256-2AYMm/VoSOYPlrF9cu/o3ZD6dLne7tYbwXPHxWzKYcQ="
   },
   "kwin": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/kwin-6.8.1.tar.xz",
-    "hash": "sha256-89cl+BBhwbqX/e+K6yEBpcXgPHfxHpoquqHf7USJ07Y="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/kwin-6.8.3.tar.xz",
+    "hash": "sha256-/Vy3g/Ig6kUmqa/uL3K1gsPofvf5Gxm8XHpmYv/n+9w="
   },
   "kwrited": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/kwrited-6.8.1.tar.xz",
-    "hash": "sha256-mz6MUrM8Wbzq8RxhZGYnVyvUr3YBmH7UHwc5UnZPAnA="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/kwrited-6.8.3.tar.xz",
+    "hash": "sha256-8wONW97oJUdbo+9sYaYyedfnJcZObcAKOetGdZ/51Oo="
   },
   "layer-shell-qt": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/layer-shell-qt-6.8.1.tar.xz",
-    "hash": "sha256-yBQaxkb7iuDzTknEwdAFG5qQrlvXrx70WFOU2J9StQ4="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/layer-shell-qt-6.8.3.tar.xz",
+    "hash": "sha256-rz5WvhDrlaWZNgBEnWyBGgjUkfeQXEChIDBAtbr5j54="
   },
   "libkscreen": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/libkscreen-6.8.1.tar.xz",
-    "hash": "sha256-CB45vH+3sLiUpx3BWJeiAirQ+LeKjhvsFjzVZvpnEvs="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/libkscreen-6.8.3.tar.xz",
+    "hash": "sha256-jw4hV7tVqjasYyyFvUQRvL8kJMR3zKMSa4tCrTP6T7g="
   },
   "libksysguard": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/libksysguard-6.8.1.tar.xz",
-    "hash": "sha256-3dFEMIaXHiiY76il8c37BsZ7Q/lU7F1BrhfJpy/qcbM="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/libksysguard-6.8.3.tar.xz",
+    "hash": "sha256-pEqjJRGhzoQujGrayXLyaNZi1zZlDP9shjYBEsTdJoE="
   },
   "libplasma": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/libplasma-6.8.1.tar.xz",
-    "hash": "sha256-xP6tFpYfjwHr/Uk5ThqZpyG2NPa+9dA3WphXKJBs3cM="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/libplasma-6.8.3.tar.xz",
+    "hash": "sha256-dvCB8tlsfczx8p+gowFXLQEVsMW+wbMu3g/qSkXCVMQ="
   },
   "milou": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/milou-6.8.1.tar.xz",
-    "hash": "sha256-UC1r1uS8qlhrZi7PYTVaweoD9kPHcrzLz+gcjhRXdx8="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/milou-6.8.3.tar.xz",
+    "hash": "sha256-h3BkAPn4InfLpK7/vMjWfnS4nzMDin1JwOfbbbMTj4Y="
   },
   "ocean-sound-theme": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/ocean-sound-theme-6.8.1.tar.xz",
-    "hash": "sha256-pRV81DFAZyhrVNZKDrJgsISwffWNzU3tmJPOPAWq/DQ="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/ocean-sound-theme-6.8.3.tar.xz",
+    "hash": "sha256-8T+F5JysNb5CnFDpWyHOKB9Ka7oC7NAGoHOtzU8pmrg="
   },
   "oxygen": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/oxygen-6.8.1.tar.xz",
-    "hash": "sha256-ieMC+hdO2v/j9AEuE9mfzw7Kq6B2ASm4fXRyFLSfysE="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/oxygen-6.8.3.tar.xz",
+    "hash": "sha256-k1apcY2uxt61UsWwYp9nDHgXugioOEitBonSwyHAG4k="
   },
   "oxygen-sounds": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/oxygen-sounds-6.8.1.tar.xz",
-    "hash": "sha256-7vTOvd3FB1Pg6qfkCbBR2nDYgEdEuX4bEt3Oj9q3leU="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/oxygen-sounds-6.8.3.tar.xz",
+    "hash": "sha256-+quP2j43zWCfUXA8knnX4jjwMunA34PeInxlvPGbYNU="
   },
   "plasma-activities": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/plasma-activities-6.8.1.tar.xz",
-    "hash": "sha256-aUGe3dtvDt9HY8otzkpfyqlu22FivK/yVTcpmN1ZHCg="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/plasma-activities-6.8.3.tar.xz",
+    "hash": "sha256-vdPEkedKLEsa+jyAdO37+LAktlhMlF5W7Z86KCVMgPE="
   },
   "plasma-activities-stats": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/plasma-activities-stats-6.8.1.tar.xz",
-    "hash": "sha256-VhwNKPTtPVNM+U+tDGIVnVVr86TtI5YoS+BvE9yAKQc="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/plasma-activities-stats-6.8.3.tar.xz",
+    "hash": "sha256-iGgf8mRg00mLlmqj0W9Lm6YOVXFAivY0G0b22jXsFB8="
   },
   "plasma-bigscreen": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/plasma-bigscreen-6.8.1.tar.xz",
-    "hash": "sha256-pGTuq36ex9RxuvNwUoBrGFWt+qoxhZ3UfKBIZBIFvIo="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/plasma-bigscreen-6.8.3.tar.xz",
+    "hash": "sha256-EdHBwuYTATrwSczOn15KLCONkQUuM77z7GE3CPTPvsc="
   },
   "plasma-browser-integration": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/plasma-browser-integration-6.8.1.tar.xz",
-    "hash": "sha256-L7Rf4uhMLuEsgbE/2d9JEUxWWmI1nDXjNgu9OiEqQ+o="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/plasma-browser-integration-6.8.3.tar.xz",
+    "hash": "sha256-TV46qnyqpLgtLJUZLoSvTV+AumLQsjQUMXEI+FseNa0="
   },
   "plasma-desktop": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/plasma-desktop-6.8.1.tar.xz",
-    "hash": "sha256-EtK45EYm9ZuWAu4Vsr2EcDOGbkpBS59NiBmZSzXY9m8="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/plasma-desktop-6.8.3.tar.xz",
+    "hash": "sha256-qgUM+xAF1vgG3DR7sRvFg9U2DdEdUbRQH2Moqnsm03A="
   },
   "plasma-dialer": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/plasma-dialer-6.8.1.tar.xz",
-    "hash": "sha256-nImbBGZc4GkmO86GBZbHua3bhfRq3dW5CoWkEtP9iLE="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/plasma-dialer-6.8.3.tar.xz",
+    "hash": "sha256-Fw/+KO/jsNIfccgetujhbYHEosI/oo9suztMbC2IK0Y="
   },
   "plasma-disks": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/plasma-disks-6.8.1.tar.xz",
-    "hash": "sha256-tKrwxKeo4jAFi4cGUrc8AWRR9skC/xnRfvXW5WrAhoc="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/plasma-disks-6.8.3.tar.xz",
+    "hash": "sha256-VrES01d2p2+0Krb9etVDKOrPXtOW5zQvK8CHRBRLbZA="
   },
   "plasma-firewall": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/plasma-firewall-6.8.1.tar.xz",
-    "hash": "sha256-6953CaXfbNHbIMV6UDIDtw053LC9v14qn7Rt89SuPF8="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/plasma-firewall-6.8.3.tar.xz",
+    "hash": "sha256-3njTyS+ICMd2XwcuNhA3NR3F+bYvAtuMbyPwby2HMjA="
   },
   "plasma-integration": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/plasma-integration-6.8.1.tar.xz",
-    "hash": "sha256-zXPp6KmXEB2p5XIFmkMPyylroO9q2+8rK9hjzxJjmwE="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/plasma-integration-6.8.3.tar.xz",
+    "hash": "sha256-4y4HTXkVn1hMMJjeVQot5GFCBJI0YC3/1QWWxXSBbls="
   },
   "plasma-keyboard": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/plasma-keyboard-6.8.1.tar.xz",
-    "hash": "sha256-Wh7NPpc3svXS7M1tQOa5DYSZBblxlawRtyyWHI+CRwA="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/plasma-keyboard-6.8.3.tar.xz",
+    "hash": "sha256-7FTmstFj2vUojKsgzMcEOCPcDio/pDHrJJnXlF+oILs="
   },
   "plasma-login-manager": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/plasma-login-manager-6.8.1.tar.xz",
-    "hash": "sha256-ySKBRtJoeKLSNq5vw0YOByLPTWK/ht33rh1QEcjX19c="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/plasma-login-manager-6.8.3.tar.xz",
+    "hash": "sha256-WWn1prvyOpEdtdwaRMwLpvNBzjr47f4zdNdWELOajZ0="
   },
   "plasma-mobile": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/plasma-mobile-6.8.1.tar.xz",
-    "hash": "sha256-mz+vVrnBw/GgP0qBcoVcMw8UdIWNmU9FbaY17bEdXus="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/plasma-mobile-6.8.3.tar.xz",
+    "hash": "sha256-1m72Carv72u+jWtLWKmNcyL9LSmw6r01OeMGardwtgw="
   },
   "plasma-nano": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/plasma-nano-6.8.1.tar.xz",
-    "hash": "sha256-3IYNfgcEBQHqx+GTZb4WzsnwVjCLFEBAUhO7wUwyuuI="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/plasma-nano-6.8.3.tar.xz",
+    "hash": "sha256-JvFS/BdFBd6K0C37fl5HdbC9gX/4zYeiriZeyFJkNKk="
   },
   "plasma-nm": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/plasma-nm-6.8.1.tar.xz",
-    "hash": "sha256-HMal/7NdjxG+L/To9MVY3gdBAIif7LAEwH7reMoWmkw="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/plasma-nm-6.8.3.tar.xz",
+    "hash": "sha256-3V5uAe/eYyIBEEAfcTFlx3QzrX+3hmTjyU3Da7QBFVQ="
   },
   "plasma-pa": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/plasma-pa-6.8.1.tar.xz",
-    "hash": "sha256-9IC+/tPz0RwTJnOgI3k9nkP6z+AMJkTJ9jjFj+qPfWY="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/plasma-pa-6.8.3.tar.xz",
+    "hash": "sha256-Jex+Ty2BBK20WDowtdUWxpkQm8JjGxAOVJqx6lsmB/8="
   },
   "plasma-sdk": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/plasma-sdk-6.8.1.tar.xz",
-    "hash": "sha256-UvCq/0s2x4ADAvxY6MFnHIhFa8yUSzq2VwBOLKMEuJU="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/plasma-sdk-6.8.3.tar.xz",
+    "hash": "sha256-KzpPLpr9TPolOYrWl7KWEtA9aOPcvTC2blBd+h7Ihsw="
   },
   "plasma-setup": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/plasma-setup-6.8.1.tar.xz",
-    "hash": "sha256-WAh87PZR36TLtD+W36CGbN828j/CXIirlFdKV3+Q0ow="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/plasma-setup-6.8.3.tar.xz",
+    "hash": "sha256-EsNWIFH+CZUhtH9AhjPGScjZbMcm8WKagRKewS+JVlc="
   },
   "plasma-systemmonitor": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/plasma-systemmonitor-6.8.1.tar.xz",
-    "hash": "sha256-P2cY/i7HqHO+4EWil1aCz0iLgUhApVHjH3H57fVEhqA="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/plasma-systemmonitor-6.8.3.tar.xz",
+    "hash": "sha256-82j4Q70NnQzSYc2mJ6mLQEJo/Kan4Vutn2nY4FCwBO0="
   },
   "plasma-thunderbolt": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/plasma-thunderbolt-6.8.1.tar.xz",
-    "hash": "sha256-R/o9IljPKVJ8yjymeueW2yXhGhd0EHVSb0F4LMvAkuA="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/plasma-thunderbolt-6.8.3.tar.xz",
+    "hash": "sha256-qZiNjD4iF6hXlISmVNlRAf4kd6Mz7yUxa3aW/kJC5tc="
   },
   "plasma-vault": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/plasma-vault-6.8.1.tar.xz",
-    "hash": "sha256-DaehXOIi01KzT5AcYzF3GlS+DS7PPBpTKkNzshLSb3Q="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/plasma-vault-6.8.3.tar.xz",
+    "hash": "sha256-mFUiefoVmVoTKUVfQrjdHkOX3587ldj/370iVc5J6+Y="
   },
   "plasma-welcome": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/plasma-welcome-6.8.1.tar.xz",
-    "hash": "sha256-STxNjIgQfePWS0LrPGsfeXhoIa4DbEU2U5jOTwkq5nE="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/plasma-welcome-6.8.3.tar.xz",
+    "hash": "sha256-2qMoxYjyFu5Q24sef+wNYjnEsGtradTmIlyGd+eFpOg="
   },
   "plasma-workspace": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/plasma-workspace-6.8.1.tar.xz",
-    "hash": "sha256-4qu35bX8jVn+Np06tOp3bhBoSvD7GooydenfZO/5fSA="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/plasma-workspace-6.8.3.tar.xz",
+    "hash": "sha256-P5hOLZYMJS7mNT72OYBzecfRuyd3/s7dBHlDIJxS/8s="
   },
   "plasma-workspace-wallpapers": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/plasma-workspace-wallpapers-6.8.1.tar.xz",
-    "hash": "sha256-qa44mxLFuctE/bQFsTw6KstFiHnCM0PmyvUKIt7wK7A="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/plasma-workspace-wallpapers-6.8.3.tar.xz",
+    "hash": "sha256-+k/3g/Qcj6CKWNMvCU16zGxawmjiM1S9SaQKNWF0Y9Y="
   },
   "plasma5support": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/plasma5support-6.8.1.tar.xz",
-    "hash": "sha256-uDR2C/UytfR5k4xVAJPSfvK3d4yrpuXj4IF5I0GtfFo="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/plasma5support-6.8.3.tar.xz",
+    "hash": "sha256-6XMpoLDSAN8V7DDL8UyFcscoae72VimpboyzcGNh0QU="
   },
   "plymouth-kcm": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/plymouth-kcm-6.8.1.tar.xz",
-    "hash": "sha256-WJu6OiJwB/7+TcEgqaiBVg+ur9or9myz4QtzSC4OZoY="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/plymouth-kcm-6.8.3.tar.xz",
+    "hash": "sha256-D/ll6DPjyjOUDgxmajUWNFo/89/XEBTL9bUZgsKSrpE="
   },
   "polkit-kde-agent-1": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/polkit-kde-agent-1-6.8.1.tar.xz",
-    "hash": "sha256-zkoxIotktLjnNf6R4TAKICxxLhMAr6hhGyAz6IC+iVo="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/polkit-kde-agent-1-6.8.3.tar.xz",
+    "hash": "sha256-Wau+TDOZZvWWHa8PcVGym2fXScT3546CGvKH6pbKtLM="
   },
   "powerdevil": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/powerdevil-6.8.1.tar.xz",
-    "hash": "sha256-r8x4XryQZsspiOqeK9zTj6yZQ4Pkm1yy5k2z+qNgN0Q="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/powerdevil-6.8.3.tar.xz",
+    "hash": "sha256-wZdhW+LxsgPtcV6gOOC6/QnYj3+vPnzbVCOlGfz9/m4="
   },
   "print-manager": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/print-manager-6.8.1.tar.xz",
-    "hash": "sha256-9CIb5CokDuwjxKZTpDPZfZvMqQnrZW6Q2/DHT6hsyls="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/print-manager-6.8.3.tar.xz",
+    "hash": "sha256-tesgjKu/wCUo1Xpyph6pKSjs+4f33SYc9hTOgxhTO5o="
   },
   "qqc2-breeze-style": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/qqc2-breeze-style-6.8.1.tar.xz",
-    "hash": "sha256-KEWvcyIzd7ORI/M3S81WrFO1Q4WzzAMutsctlsiorIA="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/qqc2-breeze-style-6.8.3.tar.xz",
+    "hash": "sha256-c1AddkcXgdEgXG+OCUytvp1lRD3jQkaiGKGoAncanUU="
   },
   "sddm-kcm": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/sddm-kcm-6.8.1.tar.xz",
-    "hash": "sha256-9n6SoAFDHU9NMacva85sIRaAT2FfsdeSfKW1HuqHL88="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/sddm-kcm-6.8.3.tar.xz",
+    "hash": "sha256-56Bpu3DwCvn8Ck9l3audKNVcIJ6EQx99w+mkRNRUMYY="
   },
   "spacebar": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/spacebar-6.8.1.tar.xz",
-    "hash": "sha256-sDGd5WPJnTFKkbXRjvQcuzORGjaJQkUJzBGt6JKhIPg="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/spacebar-6.8.3.tar.xz",
+    "hash": "sha256-ZocHiIvi6oRepAClO2jObZ6POjaJN8Xe9utmvr32KNQ="
   },
   "spectacle": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/spectacle-6.8.1.tar.xz",
-    "hash": "sha256-Q3UazBY9OIeZoKCdv4Rt72Rw/RxoRt0oYxkrbhbqPBs="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/spectacle-6.8.3.tar.xz",
+    "hash": "sha256-LEEqXjvU7PxaCiUaywSHYDCsxiJOCJc7DZgNNhG0y1k="
   },
   "systemsettings": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/systemsettings-6.8.1.tar.xz",
-    "hash": "sha256-RsikJGM0tL04KgiscMpndPtyMPnmSoCFhbeVHqVeMIQ="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/systemsettings-6.8.3.tar.xz",
+    "hash": "sha256-C09TZQmqAwusUyMKYlMg7Fbqe7QYwn5KCTOZz7+M6eY="
   },
   "union": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/union-6.8.1.tar.xz",
-    "hash": "sha256-q+pBPHn+mlIzepuKUO6Pspvn7Ti9dk63VV1yTpmznwA="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/union-6.8.3.tar.xz",
+    "hash": "sha256-zr5NM9I+4xJRkeoREw20HxnU+52C/qjFBRiQanylJ5o="
   },
   "xdg-desktop-portal-kde": {
-    "version": "6.8.1",
-    "url": "mirror://kde/stable/plasma/6.8.1/xdg-desktop-portal-kde-6.8.1.tar.xz",
-    "hash": "sha256-HrjWQZXzwHpa/sBQ1R4DG4BUJaVgwGFVLBE47igdvQU="
+    "version": "6.8.3",
+    "url": "mirror://kde/stable/plasma/6.8.3/xdg-desktop-portal-kde-6.8.3.tar.xz",
+    "hash": "sha256-19aVcW6hAadtv8zCuXwHBYucqqe7v4rZajum/O6EoQk="
   }
 }

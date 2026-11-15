@@ -7,9 +7,9 @@
 
 buildDotnetGlobalTool (finalAttrs: {
   pname = "fable";
-  version = "5.20.0";
+  version = "5.26.0";
 
-  nugetHash = "sha256-sMzIlCx/XiCTqFq/3N2naZXX7HbSsq74F48D6aMDqpg=";
+  nugetHash = "sha256-kVXzAV7CfJcZdV3IzQ4VX1N/sf2dG5c5ki4DlM+sLNM=";
 
   dotnet-sdk = dotnetCorePackages.sdk_10_0;
   dotnet-runtime = dotnetCorePackages.runtime_10_0;

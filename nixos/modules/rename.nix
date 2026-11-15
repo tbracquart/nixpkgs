@@ -106,6 +106,10 @@ in
     ] "The corresponding package was removed from nixpkgs.") # added 2026-10-02
     (mkRemovedOptionModule [
       "programs"
+      "envision"
+    ] "'envision' has been removed from nixpkgs.")
+    (mkRemovedOptionModule [
+      "programs"
       "goldwarden"
     ] "'goldwarden' has been removed from nixpkgs.")
     (mkRemovedOptionModule [
@@ -265,6 +269,10 @@ in
         See <https://grafana.com/docs/alloy/latest/set-up/migrate/> or <https://docs.fluentbit.io/manual/data-pipeline/outputs/loki>.
       ''
     )
+    (mkRemovedOptionModule [
+      "services"
+      "haste-server"
+    ] "The `services.haste-server` module has been removed because the upstream project was deleted.")
     (mkRemovedOptionModule [ "services" "homeassistant-satellite" ]
       "The `services.homeassistant-satellite` module has been replaced by `services.wyoming-satellite`."
     )
@@ -414,6 +422,10 @@ in
     (mkRemovedOptionModule [
       "services"
       "winstone"
+    ] "The corresponding package was removed from nixpkgs.")
+    (mkRemovedOptionModule [
+      "services"
+      "wg-access-server"
     ] "The corresponding package was removed from nixpkgs.")
     (mkRemovedOptionModule [ "services" "xserver" "displayManager" "auto" ] ''
       The services.xserver.displayManager.auto module has been removed
@@ -599,6 +611,13 @@ in
     '')
     (mkRemovedOptionModule [ "services" "castopod" ] ''
       services.castopod has been removed together with pkgs.castopod.
+    '')
+    (mkRemovedOptionModule [ "services" "scx" ] "Please migrate to services.scx-loader instead.")
+    (mkRemovedOptionModule [ "services" "nixops-dns" ] ''
+      services.nixops-dns has been removed together with pkgs.nixops-dns.
+    '')
+    (mkRemovedOptionModule [ "services" "sharkey" ] ''
+      services.sharkey has been removed together with pkgs.sharkey.
     '')
     # Do NOT add any option renames here, see top of the file
   ];
